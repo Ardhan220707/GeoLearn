@@ -1,0 +1,32 @@
+/* Basic styles - mobile first */
+body {
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+  background: #f7f9fc;
+  color: #222;
+}
+.navbar-brand img { margin-right: 8px; }
+
+.hero {
+  background: linear-gradient(180deg, #e8f4ff 0%, #ffffff 100%);
+  padding-top: 40px;
+  padding-bottom: 40px;
+}
+
+.card { border-radius: 12px; }
+
+#map { border-radius: 8px; }
+
+/* Right panel content */
+#provinsi-image img { max-width: 100%; border-radius: 6px; }
+
+.materi-text {
+  line-height: 1.7;
+  text-align: justify;
+  font-size: 1.05rem;
+}
+
+
+/* Responsive helpers */
+@media(min-width: 768px){
+  .hero { padding-top: 60px; padding-bottom: 60px; }
+}
